@@ -1,0 +1,42 @@
+# Proclamation n° 01/P.C.C/25 du 13 Ramadhan 1446 correspondant au 13 mars 2025 portant résultats définitifs de l’élection du renouvellement de la moitié des membres élus du Conseil de la Nation du 9 mars 2025
+
+- Juridiction : Cour constitutionnelle
+- Date : 2025-03-13
+- Publication : Journal officiel n° 19 du 19 mars 2025
+- Source : <https://www.joradp.dz/FTP/jo-francais/2025/F2025019.pdf>
+
+---
+
+La Cour constitutionnelle,
+Vu la Constitution, notamment ses articles 121 (alinéa 2), 122 (alinéa 3), 123 et 191 ;
+Vu l’ordonnance n° 21-01 du 26 Rajab 1442 correspondant au 10 mars 2021, modifiée et complétée, portant loi organique relative au régime électoral, notamment ses articles 217, 218, 219, 220, 238, 239, 240 et 241 ;
+Vu l’ordonnance n° 21-02 du 2 Chaâbane 1442 correspondant au 16 mars 2021 déterminant les circonscriptions électorales et le nombre de sièges à pourvoir pour les élections du Parlement, notamment son article 6 ;
+Vu le décret présidentiel n° 25-56 du 22 Rajab 1446 correspondant au 22 janvier 2025 portant convocation du collège électoral en vue du renouvellement de la moitié des membres élus du Conseil de la Nation ;
+Vu le règlement du 9 Safar 1444 correspondant au 5 septembre 2022 fixant les règles de fonctionnement de la Cour constitutionnelle, notamment ses articles 66 (alinéa 2), 67, 68, 69, 70 (alinéa 1er), 71 et 72 ;
+Après avoir pris connaissance des résultats provisoires de l’élection qui a eu lieu le 9 Ramadhan 1446 correspondant au 9 mars 2025 en vue du renouvellement de la moitié des membres élus du Conseil de la Nation annoncés par le Président de l’Autorité nationale indépendante des élections par intérim en date du 11 Ramadhan 1446 correspondant au 11 mars 2025, à onze heures (11 : 00) du matin ; 2- Résultats par wilaya selon le tableau ci-après :
+Wilaya Electeurs Inscrits Votants Abstenus Taux de participation Nombre de voix Candidats élus Nombre de voix obtenues Exprimées Nulles ADRAR CHLEF LAGHOUAT OUM EL BOUAGHI BATNA BEJAIA BISKRA BECHAR 285 670 419 506 990 839 474 204 279 653 417 502 941 786 462 201 6 17 2 4 49 53 12 3 97,89% 97,46% 99,52% 99,21% 95,05% 93,68% 97,47% 98,53% 271 571 394 471 892 748 428 193 8 82 23 31 49 38 34 8 Youcef IDDER Amar DEHCHAR Mohammed Elamine HAMDI Laid BOUKEFFA Abdelkader BOUBIDI Youcef BOUKOUCHA Adel ANAYA Abdelkadir MOUNGAR 115 249 211 192 175 355 210 66 2- Résultats par wilaya (suite) Wilaya Electeurs Inscrits Votants Abstenus Taux de participation Nombre de voix Candidats élus Nombre de voix obtenues Exprimées Nulles BLIDA BOUIRA TAMENGHASSET TEBESSA TLEMCEN TIARET TIZI OUZOU ALGER DJELFA JIJEL SETIF SAIDA SKIKDA SIDI BEL ABBES ANNABA GUELMA CONSTANTINE MEDEA MOSTAGANEM M’SILA MASCARA OUARGLA ORAN El BAYADH ILLIZI BORDJ BOU ARRERIDJ BOUMERDES El TARF TINDOUF TISSEMSILT El OUED KHENCHELA SOUK AHRAS TIPAZA MILA 522 722 110 487 856 705 1094 1254 677 499 1049 291 681 783 281 537 293 973 575 806 774 183 555 341 89 577 585 415 67 369 403 372 424 499 583 503 709 110 480 815 682 996 1086 662 487 987 290 638 743 273 531 289 945 563 783 760 183 521 337 89 571 549 410 66 355 389 362 416 484 569 19 13 0 7 41 23 98 168 15 12 62 1 43 40 8 6 4 28 12 23 14 0 34 4 0 6 36 5 1 14 14 10 8 15 14 96,36% 98,2% 100% 98,56% 95,21% 96,74% 91,04% 86,6% 97,78% 97,6% 94,09% 99,66% 93,69% 94,89% 97,15% 98,88% 98,63% 97,12% 97,91% 97,15% 98,19% 100% 93,87% 98,83% 100% 98,96% 93,85% 98,8% 98,51% 96,21% 96,53% 97,31% 98,11% 96,99% 97,6% 467 660 109 453 737 617 945 934 612 468 904 261 587 628 250 484 278 853 506 730 673 180 442 319 89 545 517 382 65 332 370 342 383 435 525 36 49 1 27 78 65 51 152 50 19 83 29 51 115 23 47 11 92 57 53 87 3 79 18 0 26 32 28 1 23 19 20 33 49 44 Mustapha KHELIF Mahfoud SALMI Abdel Karim NADJI Cherif HAMDI Abdelkader KASSER Lahcen BEKKOUCHE Mohammed KLALECHE Chafik BENSEGHIR Ahmed DJAROUB Boukhemis BELHIMER Abdelkrim BRIK Noureddine RAHMANI Abdelfettah CHEBIRA Mankour HAMIDI Bilel KHAFALLAH Nourredine BOUNEFLA Mohamed El Hadi KATIT Ahmed TOUMACHE Charef RIGHI Ayyoub AOUINA Miloud CHENTOUF Abou Sofiane MEHIRI Omar KHETTOU Miloud KADDOURI Said ZERGAT Djallel BOUGHANDJOUR Yacine MERDAS Redjem BOUSSAHA Djamal ABEIRI Abdelhak NEKKAS Azeddine HASANI Ammar BENABID Hamed KHADRAOUI Rachid LAIB Bader BENLARIBI 174 248 56 142 301 199 666 333 215 115 265 100 264 267 96 239 42 392 288 426 361 55 144 154 61 146 127 153 35 203 124 67 163 233 279 2- Résultats par wilaya (suite) 3. Répartition des candidats élus selon l’appartenance politique :
+Troisièmement : la présente proclamation sera publiée au Journal officiel de la République algérienne démocratique et populaire.
+Ainsi en a-t-il été délibéré par la Cour constitutionnelle en ses séances tenues les 11, 12 et 13 Ramadhan 1446 correspondant aux 11, 12 et 13 mars 2025.
+Le Président de la Cour constitutionnelle Omar BELHADJ Leila ASLAOUI, membre ;
+Bahri SAADALLAH, membre ;
+Mosbah MENAS, membre ;
+Naceurdine SABER, membre ;
+Ourdia NAIT KACI, membre ;
+Abdelaziz BERGOUG, membre ;
+Abdelouahab KHERIEF, membre ;
+Bouziane ALIANE, membre ;
+Abdelhafid OSSOUKINE, membre ;
+Ahmed BENNINI, membre. 1 2 3 4 5 6 7 8 Parti Front de Libération Nationale Parti Rassemblement National Démocratique Parti Front El Moustakbal Parti Indépendants Parti Mouvement Elbinaa El Watani Parti HMS Parti Front des Forces Socialistes Parti Tajamou Amel El Djazair Nombre de sièges 19 14 10 6 3 3 2 1 58 Deuxièmement : la présente proclamation est notifiée au Président du Conseil de la Nation et au Président de l’Autorité nationale indépendante des élections par intérim.
+Wilaya Electeurs Inscrits Votants Abstenus Taux de participation Nombre de voix Candidats élus Nombre de voix obtenues Exprimées Nulles AIN DEFLA NAAMA AIN TEMOUCHENT GHARDAIA RELIZANE TIMIMOUN BORDJ BADJI MOKHTAR OULED DJELLAL BENI ABBES IN SALAH IN GUEZZAM TOUGGOURT DJANET EL MEGHAIER EL MENIAA TOTAL 631 217 447 213 655 179 63 141 167 82 61 254 63 163 82 27236 616 215 438 212 639 178 60 141 161 80 61 248 63 163 82 26231 15 2 9 1 16 1 3 0 6 2 0 6 0 0 0 1005 97,62% 99,08% 97,99% 99,53% 97,56% 99,44% 95,24% 100% 96,41% 97,56% 100% 97,64% 100% 100% 100% 96,31% 566 211 382 206 565 169 59 137 156 78 59 244 61 158 82 24183 50 4 56 6 74 9 1 4 5 2 2 4 2 5 0 2048 Embarek SEGHIRIA Tayeb GOUNEIBER Fayçal MOULAY-MELIANI Nasreddine BABAADDOUN Abdelkader SALEM Belkacem BOULGHITI Sidi Mohammed MIMOUNI Farid DJEMMANI Abdelouahed MEBARKI Sidi Ali BEN IAICHE Mohamed CHITOU Abderraouf FEKHREDDINE GHANEM Slimane OUAIDEN Kamal CHAOUI Seddik BENCHIKH 199 99 193 72 122 50 39 49 97 35 37 113 28 77 43 — Art. 2. — Le décret exécutif n° 97-51 du 5 Chaoual 1417 correspondant au 12 février 1997 susvisé, est complété par des articles 4 bis 1 et 4 bis 2, rédigés comme suit :
+« Art. 4 bis 1. — Le poste de chef de service régional des finances et de l'équipement est un poste supérieur bénéficiant de la bonification indiciaire correspondant au niveau 10, point indiciaire 415 du tableau prévu à l'article 3 du décret présidentiel n° 07-307 du 17 Ramadhan 1428 correspondant au 29 septembre 2007, modifié, susvisé. ».
+« Art. 4 bis 2. — Les chefs de services régionaux des finances et de l'équipement sont nommés, parmi :
+— les fonctionnaires appartenant, au moins, au grade de commissaire divisionnaire de police ;
+— les fonctionnaires appartenant au grade de commissaire principal de police justifiant d'une ancienneté de cinq (5) années de service effectif en cette qualité. ».
+Art. 3. — Les dispositions de l'article 5 du décret exécutif n° 97-51 du 5 Chaoual 1417 correspondant au 12 février 1997 susvisé, sont modifiées, complétées et rédigées, comme suit :
+« Art. 5. — Les services régionaux des finances et de l'équipement sont organisés en quatre (4) bureaux, comme suit :
+— le bureau du budget et de la comptabilité ;
+— le bureau du matériel et de l'intendance ;
+— le bureau des infrastructures et du patrimoine immobilier ;
+— le bureau des moyens roulants.
+Art. 4. — Le décret exécutif n° 97-51 du 5 Chaoual 1417 correspondant au 12 février 1997 susvisé, est complété par des articles 5 bis et 5 bis 1, rédigés comme suit :
+« Art. 5 bis. — Le poste de chef de bureau au niveau du service régional des finances et de l'équipement est un poste supérieur bénéficiant de la bonification indiciaire correspondant au niveau 8, point indiciaire 285 du tableau prévu à l'article 3 du décret présidentiel n° 07-307 du 17 Ramadhan 1428 correspondant au 29 septembre 2007, modifié, susvisé. ».
