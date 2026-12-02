@@ -1,4 +1,4 @@
-# Algérie : jurisprudence constitutionnelle (privé)
+# Algérie : jurisprudence constitutionnelle
 
 Décisions, avis et proclamations du Conseil constitutionnel (jusqu'en 2020) et de la Cour constitutionnelle
 (depuis 2021) tels que publiés au Journal officiel de la République algérienne (édition française, JORADP),
